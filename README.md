@@ -1,191 +1,90 @@
-# DAA-practicals
+# DAA.PRATICAL_1
+# SUMMARY:-
+This Design and Analysis of Algorithms (DAA) notebook demonstrates the implementation and performance evaluation of four fundamental sorting algorithms: Bubble Sort, Selection Sort, Merge Sort, and Quick Sort. Each algorithm accepts user input, sorts the given array, and measures the execution time using Python's time.perf_counter() function. The implementations illustrate different algorithmic strategies, including iterative and divide-and-conquer approaches. The notebook also highlights the time complexity of these algorithms, enabling a comparison of their efficiency for different input sizes. Overall, it serves as a practical learning resource for understanding sorting techniques, algorithm design, and performance analysis.
 
-## Practical 01 — DAA_Practical01.ipynb
+# CONCLUSION:
+The notebook shows that different sorting algorithms have varying levels of efficiency depending on their approach. Bubble Sort and Selection Sort are simple to implement but are less efficient for large datasets because of their O(n²) time complexity. In contrast, Merge Sort and Quick Sort use the divide-and-conquer technique, making them significantly faster for larger inputs with an average time complexity of O(n log n). By measuring execution time, the notebook demonstrates the practical impact of algorithmic complexity on performance. Overall, the experiment emphasizes the importance of selecting the appropriate sorting algorithm based on the size and characteristics of the data to achieve optimal performance.
 
-### Bubble Sort
+# DAA.PRATICAL_2
+# SUMMARY:-
+This program demonstrates the implementation of Linear Search and Binary Search algorithms in Python. It accepts user input, searches for a given element, measures the execution time, and displays the result along with the time complexity. Linear Search checks each element one by one, whereas Binary Search works on a sorted array by repeatedly dividing the search space into two halves, making it more efficient.
 
-Bubble Sort is a simple comparison-based sorting algorithm that repeatedly steps through the list, compares adjacent elements, and swaps them if they are in the wrong order. This process is repeate[...]
+# CONCLUSION:-
+The experiment shows that Binary Search is significantly faster than Linear Search for large sorted datasets, with a time complexity of O(log n) compared to O(n) for Linear Search. However, Binary Search requires the array to be sorted, while Linear Search can be applied to both sorted and unsorted data. Therefore, the choice of algorithm depends on the nature of the input data and the application's requirements.
 
-### Insertion Sort
+# DAA.PRATICAL_3
+# SUMMARY:-
+This program implements the Heap Sort algorithm in Python. It builds a Max Heap from the input array and repeatedly extracts the largest element to produce the sorted array in ascending order. The program also measures the execution time in microseconds and displays the best, average, and worst-case time complexities.
 
-Insertion Sort builds the final sorted array one item at a time. It iterates through the array and, for each element, inserts it into the correct position relative to the already-sorted portion of[...]
+# CONCLUSION:-
+The experiment demonstrates that Heap Sort is an efficient comparison-based sorting algorithm with a consistent time complexity of O(n log n) in the best, average, and worst cases. It provides reliable performance regardless of the input order and is suitable for sorting large datasets. Although it is not a stable sorting algorithm, Heap Sort is preferred when guaranteed O(n log n) performance and constant auxiliary space (O(1)) are required.
 
-### Selection Sort
+# DAA_PRACTICAL_4
+# SUMMARY:
+In this practical, a factorial program was implemented using both iterative and recursive methods in Python. The iterative method calculates the factorial by using a loop, while the recursive method calculates it by calling the same function repeatedly until a base condition is reached. Both methods successfully produce the correct factorial value. The time complexity of both approaches is O(n), but the recursive method requires additional memory for function calls.
 
-Selection Sort divides the array into a sorted and an unsorted portion. It repeatedly selects the minimum (or maximum) element from the unsorted portion and moves it to the end of the sorted porti[...]
+# CONCLUSION:
+Through this practical, we learned how to solve the factorial problem using two different approaches. The iterative method is simple, efficient, and uses less memory, making it suitable for larger inputs. The recursive method is easier to understand and demonstrates the concept of recursion effectively. Both approaches are important for learning programming concepts and understanding different ways to solve the same problem.
 
-### Quick Sort
+# DAA_PRACTICAL_5
+# Summary:
+In this practical, the 0/1 Knapsack Problem was implemented using Dynamic Programming. The program calculates the maximum value that can be carried in a knapsack without exceeding its weight limit. Dynamic Programming helps avoid repeating the same calculations, making the solution faster and more efficient.
 
-Quick Sort is a highly efficient divide-and-conquer sorting algorithm. It selects a pivot element, partitions the array into elements less than and greater than the pivot, and then recursively sor[...]
+# Conclusion:
+The practical helped in understanding how Dynamic Programming can be used to solve optimization problems. By storing intermediate results, the algorithm finds the best possible solution efficiently. It is a useful technique for solving real-world problems that involve maximizing profit or minimizing cost under given constraints.
 
-### Merge Sort
+# DAA_PRACTICAL_6
+# Summary:
+In this practical, Matrix Chain Multiplication was implemented using Dynamic Programming. The program finds the best order to multiply a group of matrices so that the total number of calculations is minimized. By storing the results of smaller problems, it avoids repeating the same calculations and improves efficiency.
 
-Merge Sort is a stable divide-and-conquer sorting algorithm that splits the array into smaller sub-arrays, sorts them, and then merges the sorted sub-arrays back together. Merge Sort guarantees O([...]
+# Conclusion:
+This practical helped in understanding how Dynamic Programming can be used to optimize matrix multiplication. The algorithm efficiently finds the minimum multiplication cost and reduces unnecessary computations. It is a useful technique for solving complex optimization problems in computer science.
 
-## Practical 02 — DAA_Practical02.ipynb
+# DAA_PRACTICAL_7
+# SUMMARY:
+In this practical, I implemented the Making Change Problem using Dynamic Programming. The aim was to find the minimum number of coins needed to make a given amount from the available coin denominations. By breaking the problem into smaller parts and storing the results, the program was able to solve the problem efficiently. This practical helped me understand how Dynamic Programming avoids repeated calculations and provides an optimal solution in less time.
 
-Practical 02 explores core algorithm design techniques beyond simple sorting. This practical introduces and applies Greedy Algorithms, Dynamic Programming, and Divide-and-Conquer strategies to cla[...]
+# CONCLUSION:
+By completing this practical, I gained a better understanding of Dynamic Programming and its advantages over simple brute-force methods. I learned how storing previously calculated results can improve the efficiency of a program. The Making Change Problem is a good example of how Dynamic Programming can be used to solve real-life optimization problems. Overall, this practical improved my problem-solving skills and strengthened my understanding of Dynamic Programming concepts.
 
-Topics covered (examples):
+# DAA.PRACTICAL_8
+# SUMMARY:
+In this practical, I implemented a graph using Python and performed graph traversal using **Breadth First Search (BFS)** and **Depth First Search (DFS)**. BFS visits the nodes level by level using a queue, while DFS explores one path deeply before backtracking using recursion or a stack. Different graph structures were used to understand how both searching techniques work and how their traversal order changes depending on the connections between nodes.
 
-- Greedy Algorithms
-  - Activity Selection: choosing the maximum number of non-overlapping intervals using a greedy choice by finish time.
-  - Fractional Knapsack: selecting items to maximize value when fractions are allowed, using value/weight ratio.
-  - Huffman Coding (overview): building an optimal prefix code for lossless data compression using a greedy priority-queue approach.
+# CONCLUSION:
+From this practical, I understood how graphs can be represented and traversed using BFS and DFS. BFS is useful when we need to explore nodes level by level, especially for finding the shortest path in an unweighted graph. DFS is useful for exploring a graph deeply and is commonly used in problems such as path finding and cycle detection. Overall, this practical helped me understand the working and implementation of both graph searching techniques in Python.
 
-- Dynamic Programming
-  - 0/1 Knapsack: optimal selection of items without splitting, using DP to trade time for correctness.
-  - Longest Common Subsequence (LCS): finding the longest subsequence common to two sequences using DP table construction.
-  - Matrix Chain Multiplication (overview): parenthesization problem to minimize scalar multiplications through DP.
+# DAA_PRACTICAL_9
 
-- Divide and Conquer (additional practice)
-  - Binary Search: efficient searching in sorted arrays (O(log n)).
-  - Fast Exponentiation (binary exponentiation): computing powers in O(log n) time.
+# SUMMARY: 
+Prim’s algorithm is used to find the Minimum Spanning Tree (MST) of a connected, weighted graph. It starts from one vertex and repeatedly selects the minimum-weight edge that connects a selected vertex to an unselected vertex.
 
-Learning outcomes:
+# CONCLUSION:
+Thus, Prim’s algorithm was successfully implemented in Python. The program selects the minimum-weight edges to connect all vertices without forming a cycle and finds the total minimum cost of the spanning tree.
 
-- Implement and test representative algorithms for each technique.
-- Analyze time and space complexity; compare greedy vs dynamic programming trade-offs.
-- Recognize problem characteristics that make greedy approaches correct, versus those requiring dynamic programming.
 
-Feel free to tell me if you want different specific exercises added to Practical 02 (for example: more DP problems or graph-based greedy examples) or if you want the section placed elsewhere in th[...]
+# DAA_PRACTICAL_10
 
-## Practical 03 — DAA_Practical03.ipynb
+# SUMMARY: 
+Kruskal’s algorithm is used to find the Minimum Spanning Tree of a weighted graph. It sorts all edges in ascending order of their weights and selects the smallest edges one by one, avoiding edges that form a cycle.
 
-Practical 03 focuses on foundational graph and tree algorithms, along with data-structure techniques that are widely used in real-world problem solving. The practical provides hands-on implementat[...]
+# CONCLUSION:
+Thus, Kruskal’s algorithm was successfully implemented in Python. The program finds the minimum-cost spanning tree by selecting suitable edges and calculates the total weight required to connect all vertices.
 
-Topics covered (examples):
 
-- Graph Algorithms
-  - Breadth-First Search (BFS): level-order traversal for shortest paths in unweighted graphs.
-  - Depth-First Search (DFS): traversal, connectivity, and use in topological sorting and cycle detection.
-  - Dijkstra's Algorithm: single-source shortest paths for weighted graphs with non-negative weights.
-  - Minimum Spanning Trees (Prim's and Kruskal's): building MSTs using greedy approaches and union-find.
-  - Topological Sort: ordering of DAGs and its applications.
+# DAA_PRACTICAL_11
 
-- Tree and Heap Structures
-  - Binary Search Trees (BST): insertion, deletion, search, and in-order traversal.
-  - Balanced trees (overview): motivation and basics of AVL/Red-Black trees.
-  - Heaps and Priority Queues: heap operations and applications in scheduling and graph algorithms.
+# SUMMARY: 
+The Floyd–Warshall algorithm is used to find the shortest distances between all pairs of vertices in a graph. It checks whether a shorter path exists through an intermediate vertex and updates the distance matrix whenever a shorter path is found.
 
-- Disjoint Set (Union-Find)
-  - Union by rank and path compression: efficient set union and find operations, and use in Kruskal's algorithm.
+# CONCLUSION:
+Thus, the Floyd–Warshall algorithm was successfully implemented in Python. The program calculates the shortest distances between every pair of vertices and displays the final distance matrix.
 
-- Hashing and Maps
-  - Hash tables basics: collision resolution strategies and complexity trade-offs.
 
-Learning outcomes:
+# DAA_PRACTICAL_12
 
-- Implement and debug BFS, DFS, Dijkstra, Prim, and Kruskal with example inputs.
-- Use and reason about trees, heaps, and disjoint-set data structures in algorithm design.
-- Analyze time and space complexity of graph algorithms; understand when each algorithm is appropriate.
-- Apply MST and shortest-path algorithms to model and solve practical problems (network design, routing).
+# SUMMARY: 
+The Travelling Salesman Problem is used to find the minimum-cost tour in which a salesman visits every city exactly once and returns to the starting city. In this program, different possible routes are checked, and their travel costs are compared to find the shortest tour.
 
-Suggested exercises:
-
-- Compute shortest paths on sample weighted graphs using Dijkstra and compare with BFS on unweighted graphs.
-- Build MST using Kruskal and Prim on the same graph and compare results and performance.
-- Implement union-find with path compression and use it to detect cycles in undirected graphs.
-- Practice topological sorting on task-scheduling examples.
-
-If you'd like a different set of topics (for example: more on flow algorithms like Ford–Fulkerson, or graph algorithms for directed graphs), tell me and I can update this section or add extra ex[...]
-
-## Practical 04 — DAA_Practical04.ipynb
-
-Practical 04 covers advanced algorithmic techniques and important data structures that extend the foundations from the earlier practicals. The goal is to expose students to string algorithms, rang[...]
-
-Topics covered (examples):
-
-- String and Pattern Matching
-  - Knuth–Morris–Pratt (KMP): efficient linear-time pattern search using prefix-function (failure function).
-  - Rabin–Karp (overview): rolling-hash based string matching useful for multiple-pattern search and plagiarism detection.
-  - Trie and Suffix Array basics: prefix trees for fast prefix queries and suffix arrays for substring problems (overview).
-
-- Range Queries and Trees
-  - Segment Trees: range-sum, range-min, and range-update variants; building and querying in O(log n).
-  - Fenwick Tree (Binary Indexed Tree): efficient prefix-sum queries and point updates with O(log n) complexity.
-
-- Randomized and Approximation Algorithms
-  - Randomized Quickselect and randomized hashing techniques.
-  - Approximation algorithms overview (e.g., greedy approximation for set cover) and performance guarantees.
-
-- Network Flow and Matching (introductory)
-  - Max Flow (Ford–Fulkerson / Edmonds–Karp overview): modeling and solving flow problems; applications to bipartite matching.
-  - Bipartite Matching basics: greedy matching and augmenting paths.
-
-- Complexity and NP-Completeness (overview)
-  - P vs NP intuition, reductions, and common NP-complete problems (SAT, Vertex Cover, Hamiltonian Path) with practical implications.
-
-Learning outcomes:
-
-- Implement and test core string algorithms (KMP, rolling hash) and understand use-cases for suffix arrays/tries.
-- Build and use segment trees and Fenwick trees for efficient range queries and updates.
-- Understand randomized algorithms' role and basic approximation guarantees for hard problems.
-- Model simple flow problems and apply max-flow / matching techniques on small examples.
-- Gain a practical intuition for computational complexity and why some problems require approximation or heuristics.
-
-Suggested exercises:
-
-- Implement KMP and use it to find all occurrences of a pattern in a text.
-- Build a segment tree supporting range-sum queries and point updates; compare performance with a naive approach.
-- Solve a small maximum bipartite matching instance using Ford–Fulkerson or a simple augmenting-path method.
-- Implement a Fenwick Tree and use it to answer prefix-sum queries on dynamic arrays.
-- Try an approximation algorithm for a small set cover instance and compare with the optimal solution for tiny inputs.
-
-If you want additional topics in Practical 04 (for example: deeper coverage of suffix trees, streaming algorithms, or more on approximation schemes), tell me and I will extend this section.
-
-## Practical 07 — DAA_Practical07.ipynb
-
-Practical 07 builds on earlier practicals and covers advanced algorithmic topics and data structures that are critical for competitive programming and real-world systems. The practical emphasizes problem-solving patterns, performance engineering, and algorithms that scale to large inputs.
-
-Topics covered (examples):
-
-- Advanced Graph Algorithms
-  - Maximum Flow and Minimum Cut (Dinic's algorithm, Push–Relabel overview): efficient algorithms for large flow networks and practical tips for implementation.
-  - Minimum Cost Flow (overview): modeling costs with flows and brief examples.
-  - Strongly Connected Components (Kosaraju / Tarjan) and bridges/articulation points.
-  - Advanced shortest paths: Johnson's algorithm, usages of potentials, and handling negative edges.
-
-- Advanced Data Structures
-  - Heavy-Light Decomposition (HLD): path and subtree queries on trees.
-  - Segment Trees with lazy propagation, persistent segment trees, and segment-tree-of-vectors techniques.
-  - Binary Indexed Tree extensions, ordered statistic trees (policy-based data structures / order-stat tree), and treaps/splay trees.
-
-- String & Number-Theory Algorithms
-  - Suffix Automaton / Suffix Array (construction and applications) and suffix tree concepts overview.
-  - Z-algorithm and KMP revisited for advanced pattern tasks.
-  - Fast Fourier Transform (FFT) / Number Theoretic Transform (NTT) for polynomial multiplication and convolution problems.
-
-- Advanced Dynamic Programming
-  - Bitmask DP (TSP-style problems), DP on trees, and divide-and-conquer DP optimization.
-  - Knuth optimization, convex-hull trick, and other speedups for specific DP recurrences.
-
-- Offline Algorithms and Query Techniques
-  - Mo's algorithm for offline range queries and variants for trees.
-  - Sweep-line algorithms and event-based processing for geometry and interval problems.
-
-- Computational Geometry (introductory to intermediate)
-  - Convex hull (Graham scan / Andrew's monotone chain), line intersection, and rotating calipers applications.
-
-- Algorithm Engineering & Complexity
-  - Practical performance considerations: cache friendliness, constant-factor optimizations, and input/output techniques.
-  - Approximation algorithms and heuristics for NP-hard problems; randomized algorithms and probabilistic analysis.
-
-Learning outcomes:
-
-- Implement and apply advanced graph algorithms (Dinic, SCCs, min-cost flow) to model real problems.
-- Use heavy-light decomposition and persistent segment trees to answer complex tree and range queries efficiently.
-- Apply FFT/NTT to solve convolution and polynomial problems and use advanced DP optimizations to speed up solutions.
-- Understand offline query strategies (Mo's, sweep-line) and basic computational geometry tools for contest tasks.
-- Make pragmatic performance trade-offs and reason about algorithmic constants and memory usage for large inputs.
-
-Suggested exercises:
-
-- Implement Dinic's algorithm and solve a max-flow example; compare with Edmonds–Karp on dense vs sparse graphs.
-- Build a heavy-light decomposition on a tree and support path-sum and subtree-update queries.
-- Use FFT/NTT to multiply large polynomials (or multiply big integers) and compare with naive convolution.
-- Solve a TSP-like DP with bitmasking on small n, and implement divide-and-conquer DP optimization on a sample recurrence.
-- Apply Mo's algorithm to answer offline range query problems and extend it to tree queries.
-- Implement a persistent segment tree to answer historical range queries.
-
-If you want different topics in Practical 07 (for example: deeper coverage of parallel/distributed algorithms, advanced flow algorithms, or more geometry), tell me and I can adjust the section or add specific exercises.
+# CONCLUSION: 
+Thus, the Travelling Salesman Problem was successfully implemented in Python using the brute-force method. The program checks all possible tours and displays the route with the minimum travel cost.
